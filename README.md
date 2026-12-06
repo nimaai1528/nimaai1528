@@ -11,7 +11,7 @@ I build **Telegram bots** and **small serverless tools**: free-tier friendly, ze
 | 🖥️ [**free-landing-page-template**](https://github.com/nimaai1528/free-landing-page-template) | Responsive SaaS launch page in plain HTML + CSS with dark mode. [Live demo](https://nimaai1528.github.io/free-landing-page-template/) |
 
 ### 🌍 Multilingual out of the box
-The Telegram FAQ & Support Bot ships with **8 languages** (English, Spanish, German, French, Russian, Turkish, Arabic, Persian). It auto-detects the user's language, and you add a new one by copying one block of text.
+My Telegram FAQ & Support Bot and AI Bot Pro ship with **8 languages** (English, Spanish, German, French, Russian, Turkish, Arabic, Persian). They auto-detect the user's language, and you add a new one by copying one block of text.
 
 ### 🚀 Try it
 - 💬 Demo AI bot: [@nimaaaai_bot](https://t.me/nimaaaai_bot)
